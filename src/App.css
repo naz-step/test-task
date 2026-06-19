@@ -1,0 +1,123 @@
+.app-shell {
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.16), rgba(124, 58, 237, 0.08) 45%, rgba(234, 179, 8, 0.08)),
+    #eef3f1;
+}
+
+.app-container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.page-header,
+.metric-panel,
+.table-panel {
+  border: 1px solid rgba(100, 113, 125, 0.18);
+  box-shadow: 0 22px 70px rgba(23, 33, 43, 0.08);
+}
+
+.page-header {
+  padding: 28px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(246, 250, 249, 0.9)),
+    #ffffff;
+}
+
+.header-icon,
+.metric-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+}
+
+.header-icon {
+  color: #0f766e;
+  background: rgba(15, 118, 110, 0.12);
+}
+
+.eyebrow {
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.header-copy {
+  max-width: 650px;
+  margin-top: 8px;
+}
+
+.metric-panel {
+  flex: 1 1 0;
+  padding: 18px;
+}
+
+.metric-icon-blue {
+  color: #075985;
+  background: rgba(14, 116, 144, 0.12);
+}
+
+.metric-icon-green {
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.12);
+}
+
+.metric-value {
+  color: #17212b;
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.metric-label {
+  color: #64717d;
+  font-size: 13px;
+}
+
+.table-panel {
+  padding: 20px;
+}
+
+.data-grid-wrap {
+  width: 100%;
+  min-height: 520px;
+}
+
+.not-found-shell {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.16), rgba(124, 58, 237, 0.08) 45%, rgba(234, 179, 8, 0.08)),
+    #eef3f1;
+}
+
+.not-found-panel {
+  padding: 32px;
+  border: 1px solid rgba(100, 113, 125, 0.18);
+  box-shadow: 0 22px 70px rgba(23, 33, 43, 0.08);
+}
+
+.not-found-code {
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+@media (max-width: 700px) {
+  .app-container {
+    padding: 16px;
+  }
+
+  .page-header,
+  .table-panel,
+  .not-found-panel {
+    padding: 16px;
+  }
+}
